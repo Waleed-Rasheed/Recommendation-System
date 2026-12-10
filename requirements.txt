@@ -1,7 +1,5 @@
 numpy
 pandas
-flask
-requests
+streamlit
 scikit-learn
-ast
-pickle
+requests
