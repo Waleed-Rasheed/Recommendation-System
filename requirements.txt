@@ -1,0 +1,7 @@
+numpy
+pandas
+flask
+requests
+scikit-learn
+ast
+pickle
